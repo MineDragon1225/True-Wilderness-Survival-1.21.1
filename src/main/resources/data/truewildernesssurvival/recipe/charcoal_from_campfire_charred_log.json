@@ -1,6 +1,6 @@
 {
   "type": "minecraft:campfire_cooking",
-  "category": "charcoal",
+  "category": "misc",
   "cookingtime": 1200,
   "experience": 0,
   "group": "charcoal",
